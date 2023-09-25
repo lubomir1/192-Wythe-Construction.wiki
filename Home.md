@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Project
 
 We are building a calorie tracking app
