@@ -10,8 +10,6 @@ We are building a calorie tracking app
 
 **Summary** 
 
-[[include:MeetingSummary]]
+# Deliverables
 
-**Action items**
-<fill in>
-
+The final app is as follows...
