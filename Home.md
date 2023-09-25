@@ -7,7 +7,7 @@ We are building a calorie tracking app
 ## Weekly meeting on Sep 24, 2023
 
 **Summary** 
-<fill-in>
+(text)
 
 **Action items**
 <fill in>
