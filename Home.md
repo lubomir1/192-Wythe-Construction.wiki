@@ -8,6 +8,3 @@
 
 
 
-# Deliverables
-
-The final app is as follows...
