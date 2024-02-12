@@ -1,6 +1,6 @@
 # Project
 
-We are building a calorie tracking app
+192 Wythe Avenue -- Community Center
 
 # Meetings
 
