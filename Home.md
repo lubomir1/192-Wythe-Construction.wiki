@@ -6,7 +6,7 @@
 
 ## Concrete Pour Planning Meeting
 
-The team discussed a problem with the formwork alignment that will delay the concrete pour. A night shift was proposed to expedite the repair, which will increase costs due to overtime. Safety measures for night work were also discussed. The concrete delivery will be rescheduled, and the supplier will be notified of the changes. The team agreed to focus on mitigating the delay's impact and maintaining clear communication.
+The team discussed a snag with the formwork that requires at least two additional days to fix, pushing past the scheduled pour date. To mitigate the delay, a night shift was proposed to rework the formwork. Safety measures for night work were discussed. The concrete delivery will be rescheduled. The team will reconvene in two days to assess progress.
 
 # Deliverables
  
